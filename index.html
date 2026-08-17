@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lovable - Pro Tools</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <div class="sp-app">
+      <!-- Header -->
+      <header class="sp-header">
+        <div class="sp-brand">
+          <div class="sp-logo-wrap">
+            <img class="sp-logo" src="assets/logo-square.png" alt="Lovable" />
+          </div>
+          <div class="sp-brand-text">
+            <span class="sp-name">Lovable</span>
+            <span class="sp-ver">Pro Tools</span>
+          </div>
+        </div>
+        <div class="sp-header-actions">
+          <button class="sp-icon-btn sp-notif-btn" title="Notifications">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+              <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+            </svg>
+            <span class="sp-notif-badge" style="display:none">0</span>
+          </button>
+          <button class="sp-icon-btn sp-theme-btn" title="Toggle theme">
+            <svg class="sp-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+            <svg class="sp-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <button class="sp-icon-btn sp-logout-btn" title="Logout">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Notification Panel -->
+      <div class="sp-notif-panel" id="sp-notif-panel" style="display:none">
+        <div class="sp-notif-head">
+          <span class="sp-notif-title">Notifications</span>
+          <button class="sp-notif-close" id="sp-notif-close">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div class="sp-notif-list" id="sp-notif-list">
+          <p class="sp-notif-empty">Loading...</p>
+        </div>
+      </div>
+
+      <!-- Main body (JS will render into #sp-body) -->
+      <main class="sp-body" id="sp-body">
+        <div class="sp-loading">
+          <div class="sp-spinner"></div>
+          <p>Loading...</p>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="sp-footer" id="sp-footer" style="display:none">
+        <span class="sp-footer-copy">Lovable &copy; 2025</span>
+        <span class="sp-footer-badge">v6.0</span>
+        <button class="sp-back-to-popup" id="sp-back-to-popup" title="Back to popup" style="
+          display:inline-flex;align-items:center;gap:4px;
+          font-size:10px;color:var(--ql-text-muted);
+          background:none;border:1px solid var(--ql-border);
+          border-radius:var(--ql-radius-xs);padding:3px 8px;
+          cursor:pointer;font-family:inherit;transition:all 0.18s ease;
+        ">
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+          Popup
+        </button>
+      </footer>
+    </div>
+
+    <script src="scripts/shared/jszip.min.js"></script>
+    <script src="scripts/shared/jszip.min.js"></script>
+    <script src="scripts/shared/fingerprint.js"></script>
+    <script src="scripts/shared/flow.js"></script>
+    <script src="scripts/shared/translations.js"></script>
+    <script src="scripts/panel/panel-templates.js"></script>
+    <script src="scripts/panel/panel.js"></script>
+  </body>
+</html>
